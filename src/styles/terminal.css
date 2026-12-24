@@ -1,0 +1,66 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #ccc;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.terminal {
+    padding: 30px;
+    max-width: 900px;
+}
+
+.output {
+    color: #aaa;
+}
+
+.warning {
+    color: #d6b94a;
+}
+
+.clue {
+    color: #fff;
+    margin-left: 20px;
+    line-height: 2;
+}
+
+.cursor {
+    animation: blink 1s steps(2, start) infinite;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes blink {
+    to {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 600px) {
+    .terminal {
+        padding: 18px;
+        font-size: 12px;
+    }
+
+    .clue {
+        margin-left: 8px;
+    }
+}
